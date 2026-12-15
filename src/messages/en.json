@@ -1,0 +1,8 @@
+{
+  "brand": "QuizBot",
+  "slogan": "Test your knowledge. Learn. Conquer new milestones.",
+  "nav": { "arena": "Arena", "play": "Play", "create": "Create", "compete": "Compete", "collection": "Collection" },
+  "landing": { "headline": "Knowledge is the most exciting game", "cta": "Enter the Arena", "sample": "Sample question" },
+  "onboarding": { "welcome": "Welcome to QuizBot", "finish": "Get Started" },
+  "game": { "question": "Question", "score": "Score", "time": "Time", "correct": "Correct!", "wrong": "Incorrect", "finish": "Finish" }
+}

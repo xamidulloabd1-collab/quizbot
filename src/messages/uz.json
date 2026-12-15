@@ -1,0 +1,8 @@
+{
+  "brand": "QuizBot",
+  "slogan": "Bilimingizni sinang. O'rganing. Yangi marralarni zabt eting.",
+  "nav": { "arena": "Arena", "play": "O'ynash", "create": "Yaratish", "compete": "Musobaqa", "collection": "To'plam" },
+  "landing": { "headline": "Bilim — eng qiziqarli o'yin", "cta": "Arenaga kirish", "sample": "Namunali savol" },
+  "onboarding": { "welcome": "QuizBot'ga xush kelibsiz", "finish": "Boshlash" },
+  "game": { "question": "Savol", "score": "Ball", "time": "Vaqt", "correct": "To'g'ri!", "wrong": "Xato", "finish": "Yakunlash" }
+}

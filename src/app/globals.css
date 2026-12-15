@@ -1,27 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Nunito+Sans:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root { --bg: #F7F5FF; --fg: #151126; }
+.dark { --bg: #151126; --fg: #F7F5FF; }
+
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Nunito Sans", sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+}
+h1, h2, h3, h4 { font-family: "Outfit", sans-serif; }
+.font-mono-score { font-family: "Space Mono", monospace; }
+
+.tile-1 { background: #EF4444; }
+.tile-2 { background: #3B82F6; }
+.tile-3 { background: #F59E0B; }
+.tile-4 { background: #10B981; }
+
+/* Touch targets */
+button, a { min-height: 44px; }
+
+/* Safe area for mobile notches */
+.safe-top { padding-top: env(safe-area-inset-top, 0); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
-}
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c4b5fd; border-radius: 8px; }
+.dark ::-webkit-scrollbar-thumb { background: #4c1d95; }
